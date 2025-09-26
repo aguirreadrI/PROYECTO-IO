@@ -1,0 +1,9 @@
+Nuestro sistema de plantillas y prompts de IA está dirigido a:
+
+1.  **Futuros Alumnos sin Experiencia en IA:** Personas interesadas en nuestros cursos que nunca han utilizado herramientas de inteligencia artificial. El sistema les ofrece una manera sencilla y guiada de comunicarse eficazmente, reduciendo la fricción en procesos como la inscripción o la consulta de dudas.
+
+2.  **Estudiantes Actuales:** Alumnos que buscan optimizar su flujo de trabajo, generar ideas para proyectos o mejorar la redacción de sus trabajos prácticos utilizando la IA como un asistente personal.
+
+3.  **Profesionales que Buscan Actualizarse:** Trabajadores que desean incorporar la IA en sus tareas diarias y ven en nuestros cursos y herramientas un primer paso práctico y aplicado para lograrlo.
+
+El objetivo es desmitificar la IA y presentarla como una herramienta accesible y potente para mejorar la productividad y el aprendizaje.

@@ -1,0 +1,470 @@
+html {
+    scroll-behavior: smooth;
+}
+
+/* --- General --- */
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    color: #333;
+    background-color: #f4f4f9;
+}
+
+main {
+    max-width: 900px;
+    margin: auto;
+    padding: 20px;
+}
+
+section {
+    background: #fff;
+    margin-bottom: 25px;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+h2 {
+    color: #0056b3; /* Azul institucional */
+    border-bottom: 2px solid #e0e0e0;
+    padding-bottom: 10px;
+    margin-top: 0;
+}
+
+/* --- Navbar --- */
+.navbar {
+    background: #fff;
+    color: #333;
+    padding: 1rem;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.navbar .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 900px;
+    margin: auto;
+}
+
+.navbar-brand {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #0056b3;
+    text-decoration: none;
+}
+
+.navbar-nav {
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 0; /* Asegurarse de que no haya padding por defecto */
+}
+
+.navbar-nav li + li {
+    margin-left: 1.5rem; /* Añadir margen solo entre los elementos */
+}
+
+.navbar-nav a {
+    color: #333;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.navbar-nav a:hover {
+    color: #0056b3;
+}
+
+/* --- Header y Hero --- */
+.hero {
+    background: linear-gradient(rgba(0, 86, 179, 0.8), rgba(0, 86, 179, 0.8)), url('https://source.unsplash.com/random/1600x900/?technology,education') no-repeat center center/cover;
+    color: white;
+    text-align: center;
+    padding: 10px 20px;
+}
+
+.hero-content {
+    position: relative;
+    max-width: 900px;
+    margin: auto;
+    padding: 0 230px; /* Add padding to make space for logos */
+    background-image: url('assets/LOGO CENTRO (1).png'), url('assets/sin fondo 2.png');
+    background-repeat: no-repeat, no-repeat;
+    background-position: left center, right center;
+    background-size: 200px, 200px; /* Bigger size */
+}
+
+.hero h1 {
+    font-size: 2.8em;
+    margin: 0;
+}
+
+.hero .subtitle {
+    font-size: 1.2em;
+    font-weight: 300;
+    margin-bottom: 1.5rem;
+}
+
+/* --- Cursos --- */
+.cursos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.curso-card {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 20px;
+    background: #fafafa;
+    text-align: center; /* Centrar contenido */
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.curso-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.curso-icon {
+    font-size: 2.5rem; /* Tamaño del ícono */
+    color: #0056b3; /* Color institucional */
+    margin-bottom: 15px;
+}
+
+.curso-card h3 {
+    margin-top: 0;
+    color: #0056b3;
+    font-size: 1.1em;
+}
+
+.curso-card p {
+    font-size: 0.95em;
+    color: #555;
+}
+
+/* --- Prototipo Generador --- */
+.generador-container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label {
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+select, button, textarea {
+    padding: 12px;
+    font-size: 1em;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+button {
+    background-color: #28a745; /* Verde para acción positiva */
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #218838;
+}
+
+#resultado {
+    margin-top: 15px;
+    display: none; /* Oculto hasta que se genere un prompt */
+    flex-direction: column;
+    gap: 10px;
+}
+
+#copiar-btn {
+    background-color: #007bff; /* Azul para acción secundaria */
+}
+
+#copiar-btn:hover {
+    background-color: #0069d9;
+}
+
+
+/* --- Botones Link --- */
+.button-link {
+    display: inline-block;
+    background-color: #28a745;
+    color: white;
+    padding: 15px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 1.1em;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+.button-link:hover {
+    background-color: #218838;
+    color: white;
+}
+
+.button-link-secondary {
+    display: inline-block;
+    background-color: #6c757d;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+.button-link-secondary:hover {
+    background-color: #5a6268;
+    color: white;
+}
+
+.back-link-container {
+    margin-top: 25px;
+    text-align: center;
+}
+
+.text-center {
+    text-align: center;
+}
+
+/* --- Testimonios --- */
+.testimonios-slider-container {
+    position: relative;
+}
+
+.testimonios-grid {
+    display: flex;
+    gap: 25px;
+    overflow-x: auto; /* Permitir scroll horizontal */
+    scroll-behavior: smooth;
+    padding-bottom: 15px; /* Espacio para la barra de scroll si aparece */
+    -ms-overflow-style: none;  /* IE y Edge */
+    scrollbar-width: none;  /* Firefox */
+}
+
+.testimonios-grid::-webkit-scrollbar {
+    display: none; /* Ocultar barra de scroll en Chrome, Safari y Opera */
+}
+
+.testimonio-card {
+    flex: 0 0 300px; /* No crece, no se encoge, base de 300px */
+    background: #fafafa;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.testimonio-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.testimonio-img {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-color: #0056b3; /* Color de placeholder */
+    margin-right: 15px;
+    flex-shrink: 0;
+    /* Para agregar una imagen: background-image: url('path/to/image.jpg'); background-size: cover; */
+}
+
+.testimonio-header cite {
+    font-weight: bold;
+    font-style: normal;
+    color: #333;
+}
+
+.testimonio-header cite span {
+    display: block;
+    font-weight: normal;
+    font-size: 0.9em;
+    color: #666;
+}
+
+.testimonio-body blockquote {
+    margin: 0;
+    font-style: italic;
+    color: #555;
+    border-left: 3px solid #e0e0e0;
+    padding-left: 15px;
+}
+
+.slider-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(255, 255, 255, 0.8);
+    border: 1px solid #ccc;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    cursor: pointer;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    color: #333;
+    transition: background-color 0.3s, box-shadow 0.3s;
+}
+
+.slider-btn:hover {
+    background-color: #fff;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.prev-btn {
+    left: -20px;
+}
+
+.next-btn {
+    right: -20px;
+}
+
+
+/* --- FAQ --- */
+.faq-container {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.faq-item {
+    border-bottom: 1px solid #e0e0e0;
+    margin-bottom: 10px;
+}
+
+.faq-item summary {
+    font-weight: bold;
+    padding: 15px;
+    cursor: pointer;
+    outline: none;
+    position: relative;
+    user-select: none;
+}
+
+.faq-item summary::-webkit-details-marker {
+    display: none; /* Ocultar marcador por defecto en Chrome/Safari */
+}
+
+.faq-item p {
+    padding: 0 15px 15px;
+    margin: 0;
+    color: #555;
+}
+
+
+/* --- Contacto --- */
+#contacto {
+    text-align: left;
+}
+
+.contact-form {
+    max-width: 600px;
+    margin: 20px auto 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-form .form-group label {
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1em;
+    box-sizing: border-box; /* Asegura que el padding no afecte el ancho total */
+}
+
+.contact-form button {
+    width: 100%;
+    padding: 15px;
+    font-size: 1.1em;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #333;
+    color: white;
+    margin-top: 30px;
+}
+
+.social-media {
+    margin-bottom: 1rem;
+}
+
+.social-media a {
+    color: white;
+    margin: 0 0.5rem;
+    font-size: 1.5rem;
+    text-decoration: none;
+}
+
+/* --- Responsive Design --- */
+@media (max-width: 768px) {
+    .navbar .container {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+
+    .hero h1 {
+        font-size: 2em; /* Reducir tamaño de fuente para móviles */
+    }
+
+    .hero {
+        padding: 10px 15px; /* Reducir padding en el hero */
+    }
+
+    main {
+        padding: 10px; /* Reducir padding principal */
+    }
+
+    section {
+        padding: 15px; /* Reducir padding de las secciones */
+    }
+
+    .cursos-grid {
+        grid-template-columns: 1fr; /* Forzar una sola columna en móviles */
+    }
+    
+    .hero-content {
+        padding: 0 140px; /* Adjust padding for smaller screens */
+        background-size: 120px, 120px;
+    }
+}
+
+@media (max-width: 480px) {
+    .navbar-nav {
+        flex-direction: column;
+        gap: 0.5rem;
+        align-items: center;
+    }
+
+    .hero-content {
+        padding: 0;
+        background-image: none;
+    }
+}
